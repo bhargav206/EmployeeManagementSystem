@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            color: rgb(93, 0, 255);
+            background-color: aliceblue;
+
+        }
+        form{
+            margin-top: 40px;
+            border: none;
+            padding: 30px;
+            border-radius: 10px;
+            display: inline-block;
+            transition: transform 0.3s ease-in-out;
+            text-align: left;
+            box-shadow: 0 2px 4px black;
+            background-color: white;
+        }
+        form:hover{
+            transform: scale(1.02);
+            box-shadow: 0 4x 8px aliceblue;
+        }
+        input,select{
+            padding: 10px;
+            margin: 10px;
+            border-radius: 10px;
+            border:1px solid black;
+            font-size: 16px;
+            width: 250px;
+
+        }
+        label{
+            font-size: 18px;
+            margin: left 10px;
+        }
+
+        button{
+            padding: 10px 20px;
+            font-size: 18px;
+            border:none;
+            border-radius: 5px;
+            background-color: rgb(0, 255, 81);
+            cursor: pointer;
+            transition: background-color 0.3s ease-in-out;
+            margin-left: 90px;
+
+        }
+        button:hover {
+            background-color: blueviolet;
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body>
+    <h1>welcome to employee management</h1>
+    <form action="http://localhost:8080/employee/create"method="post">
+    <label for="id">enter your id</label>
+    <input type="number" id="id"><br><br>
+
+     <label for="name">enter your name</label>
+    <input type="text" name="name"><br><br>
+
+    <label for="role">enter your role</label>
+    <input type="text" role="role"><br><br>
+
+     <label for="salary">enter your salary</label>
+    <input type="number" salary="salary"><br><br>
+
+
+    <button type="login">login</button>
+    </form>
+    <br><br>
+</body>
+</html>
